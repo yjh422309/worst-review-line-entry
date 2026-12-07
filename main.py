@@ -4,6 +4,7 @@ Writes the one-line entry (LINE) to entry.txt in the output dir.
 """
 import os
 
+# The entry line: exactly one line, 125 chars, under the 140-char limit.
 LINE = "Nit: the function you named `finalFix_v2_REAL` is neither final, a fix, nor real, and it's in all three release branches now."
 
 
